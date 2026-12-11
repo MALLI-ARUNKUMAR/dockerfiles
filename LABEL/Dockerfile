@@ -1,0 +1,4 @@
+FROM almalinux9
+LABEL COURSE="Docker" \
+      TRAINER="Arunkumar" \
+      DURATION="10Hrs"
