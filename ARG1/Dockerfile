@@ -5,4 +5,4 @@ ARG   COURSE="Docker" \
       DURATION="10Hrs" \
       AUTHOR="Joindevops"
 RUN echo "course is ${COURSE}"   
-CMD {"sleep","100"}   
+CMD ["sleep","100"]   
