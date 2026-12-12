@@ -1,2 +1,3 @@
 FROM almalinux:9
-cmd ["ping", "google.com"]
+
+CMD ["ping", "google.com"]
